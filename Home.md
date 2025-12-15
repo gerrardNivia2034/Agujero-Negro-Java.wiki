@@ -1,1 +1,1 @@
-Welcome to the Agujero-Negro-Java wiki!
+**¿Qué es un agujero negro?**
